@@ -166,7 +166,7 @@ Data visualization and performance analysis.
 ```
 .
 ├── California_price_prediction.py               # full pipeline (Sections A-E)
-├── california-housing-dataset.pkl # split data (dict) - see Dataset section
+├── california-housing-dataset.pkl             # split data (dict) - see Dataset section
 └── README.md
 ```
 
