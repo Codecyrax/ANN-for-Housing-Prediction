@@ -149,6 +149,14 @@ Random seeds are fixed (`42`) for NumPy and TensorFlow, so runs are largely repr
 - **Training:** batch size 32, up to 100 epochs, early stopping on validation loss (patience 12) with best weights restored
 
 ## Key Learning Outcomes
+
+<img width="1109" height="748" alt="feature_histograms" src="https://github.com/user-attachments/assets/4bb7ccd7-08f5-4aa5-b26b-abb9d3dcee80" />
+<img width="700" height="700" alt="actual_vs_predicted" src="https://github.com/user-attachments/assets/473ef888-8482-4231-9562-43fd8580d612" />
+<img width="900" height="500" alt="classification_accuracy" src="https://github.com/user-attachments/assets/8fa24a76-6196-48f4-93e8-027e977d5fc2" />
+<img width="900" height="500" alt="classification_loss" src="https://github.com/user-attachments/assets/eb6f866c-fd92-45a8-ab8e-3562463909ec" />
+<img width="700" height="500" alt="classification_performance" src="https://github.com/user-attachments/assets/413390a2-6057-4e14-a68f-f8ad2881c3ef" />
+<img width="900" height="500" alt="regression_loss" src="https://github.com/user-attachments/assets/417997ad-20e2-494e-80af-2c4af8609313" />
+
 This project demonstrates:
 
 Data preprocessing and feature standardization.
