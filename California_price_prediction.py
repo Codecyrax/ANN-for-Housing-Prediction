@@ -1,7 +1,7 @@
-/*
- * Author: Zico (codecyrax)
- * Created: 2023 @ TUGraz
- */
+"""
+Author: Zico (codecyrax)
+Created: 2023 @ TUGraz
+"""
 
 import pickle
 import tensorflow as tf
